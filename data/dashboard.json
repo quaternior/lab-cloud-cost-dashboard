@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:55:24.035361+00:00",
+  "generated_at": "2026-12-31T16:20:55.432427+00:00",
   "providers": {
     "aws": {
       "cost_basis": "UnblendedCost: CUR 청구월 기준, 세금·크레딧 포함. 파트너 최종 청구액과 다를 수 있음.",
@@ -9,7 +9,7 @@
           "scope": "cost"
         }
       ],
-      "generated_at": "2026-12-31T07:55:24.035361+00:00",
+      "generated_at": "2026-12-31T16:20:55.432427+00:00",
       "history_note": "CloudTrail API 요청 기록과 관측 상태. 실제 상태 전환 시각·전체 과거 이력을 보장하지 않음.",
       "instances": [],
       "label": "AWS",
@@ -24,8 +24,14 @@
     },
     "gpu-first": {
       "cost_enabled": false,
-      "errors": [],
-      "generated_at": "2026-12-31T07:55:24.035361+00:00",
+      "errors": [
+        {
+          "error": "HTTP_401",
+          "scope": "gpu-first/auth",
+          "user": "default"
+        }
+      ],
+      "generated_at": "2026-12-31T16:20:55.432427+00:00",
       "history_note": "등록된 사용자의 VESSL run 이력. running 상태 시간만 합산하며 대기 시간은 제외합니다.",
       "instances": [
         {
@@ -82,7 +88,7 @@
             "2026-09": 0.952079
           },
           "state": "terminated",
-          "state_stale": false,
+          "state_stale": true,
           "type": "a100-2"
         },
         {
@@ -117,16 +123,16 @@
           "runtime_basis": "VESSL running 상태 구간 · 대기 시간 제외 · 청구 시간과 다를 수 있음",
           "runtime_hours": {},
           "state": "terminated",
-          "state_stale": false,
+          "state_stale": true,
           "type": "a100-4"
         }
       ],
       "label": "GPU First",
       "months": [],
-      "projects_checked": 57,
+      "projects_checked": 0,
       "sources_configured": 1,
-      "sources_connected": 1,
-      "status": "connected",
+      "sources_connected": 0,
+      "status": "partial",
       "users_found": [
         "jhkim00"
       ],
